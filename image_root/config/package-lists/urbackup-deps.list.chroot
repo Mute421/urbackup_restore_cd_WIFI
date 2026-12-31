@@ -16,7 +16,14 @@ file
 xserver-xorg-legacy
 zstd
 btrfs-progs
+firmware-linux-nonfree
 firmware-iwlwifi
+firmware-realtek
+firmware-atheros
+firmware-mediatek
+firmware-brcm80211
+firmware-libertas
+firmware-zd1211
 wireless-tools
 iw
 rfkill
@@ -24,3 +31,4 @@ wpasupplicant
 network-manager
 network-manager-gnome
 isc-dhcp-client
+
