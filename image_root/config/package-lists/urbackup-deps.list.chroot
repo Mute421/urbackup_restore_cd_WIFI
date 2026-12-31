@@ -17,3 +17,10 @@ xserver-xorg-legacy
 zstd
 btrfs-progs
 firmware-iwlwifi
+wireless-tools
+iw
+rfkill
+wpasupplicant
+network-manager
+network-manager-gnome
+isc-dhcp-client
